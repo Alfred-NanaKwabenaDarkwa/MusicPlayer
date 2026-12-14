@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aether.player.MusicRepositoryTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-09T11:11:56" hostname="DESKTOP-22EBTKE" time="0.278">
+  <properties/>
+  <testcase name="testSongSortingByDurationDescending" classname="com.aether.player.MusicRepositoryTest" time="0.108"/>
+  <testcase name="testGroupingByArtist" classname="com.aether.player.MusicRepositoryTest" time="0.0"/>
+  <testcase name="testSongSortingByTitleAscending" classname="com.aether.player.MusicRepositoryTest" time="0.007"/>
+  <testcase name="testSearchFiltering" classname="com.aether.player.MusicRepositoryTest" time="0.152"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

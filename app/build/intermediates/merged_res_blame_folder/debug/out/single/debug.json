@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.aether.player.app-merged_res-76:/xml_backup_rules.xml.flat",
+        "source": "com.aether.player.app-main-78:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.aether.player.app-merged_res-76:/xml_data_extraction_rules.xml.flat",
+        "source": "com.aether.player.app-main-78:/xml/data_extraction_rules.xml"
+    }
+]
